@@ -1,0 +1,75 @@
+# Alien-Skin fuer Asteroiden-Jagd ab Version 21.2
+name = Alien-Skin + Zäher Asteroid v2
+skin_preis = 200
+farbe_schuss = 140,255,120
+
+rakete_zeile = ......gggg......
+rakete_zeile = ....ggggyggg....
+rakete_zeile = ...gpgwwwwgpg...
+rakete_zeile = ..gggwwwwwwggg..
+rakete_zeile = ..ggwwwnnnnwgg..
+rakete_zeile = ..ggwwnnnknngg..
+rakete_zeile = ..ywwwnnnnnnwg..
+rakete_zeile = ..ggwwnnnknngg..
+rakete_zeile = ..ggwwwnnnnwgg..
+rakete_zeile = ..gggwwwwwwggg..
+rakete_zeile = ...gpgwwwwgyg...
+rakete_zeile = ....ggggyggg....
+rakete_zeile = ......gggg......
+
+muetze_zeile = .......
+muetze_zeile = .....nw
+muetze_zeile = ...nnnn
+muetze_zeile = .nn....
+muetze_zeile = n......
+muetze_zeile = .......
+muetze_zeile = .......
+muetze_zeile = .......
+muetze_zeile = n......
+muetze_zeile = .nn....
+muetze_zeile = ...nnnn
+muetze_zeile = .....nw
+muetze_zeile = .......
+
+feuer_zeile = ................
+feuer_zeile = .y....n.....nnn.
+feuer_zeile = .....nyn...nnynn
+feuer_zeile = ......n....nyyyn
+feuer_zeile = .........n.nnynn
+feuer_zeile = ...y....nyn.nnn.
+feuer_zeile = .........n......
+
+# Zaeher Asteroid (30 statt 10 Leben) in jeder Welle von 8 bis 39.
+# Eine Zeile gilt fuer jede N-te Welle, deshalb eine Zeile pro Zahl.
+regel = welle 8 : asteroid 4
+regel = welle 9 : asteroid 4
+regel = welle 10 : asteroid 4
+regel = welle 11 : asteroid 4
+regel = welle 12 : asteroid 4
+regel = welle 13 : asteroid 4
+regel = welle 14 : asteroid 4
+regel = welle 15 : asteroid 4
+regel = welle 16 : asteroid 4
+regel = welle 17 : asteroid 4
+regel = welle 18 : asteroid 4
+regel = welle 19 : asteroid 4
+regel = welle 20 : asteroid 4
+regel = welle 21 : asteroid 4
+regel = welle 22 : asteroid 4
+regel = welle 23 : asteroid 4
+regel = welle 24 : asteroid 4
+regel = welle 25 : asteroid 4
+regel = welle 26 : asteroid 4
+regel = welle 27 : asteroid 4
+regel = welle 28 : asteroid 4
+regel = welle 29 : asteroid 4
+regel = welle 30 : asteroid 4
+regel = welle 31 : asteroid 4
+regel = welle 32 : asteroid 4
+regel = welle 33 : asteroid 4
+regel = welle 34 : asteroid 4
+regel = welle 35 : asteroid 4
+regel = welle 36 : asteroid 4
+regel = welle 37 : asteroid 4
+regel = welle 38 : asteroid 4
+regel = welle 39 : asteroid 4

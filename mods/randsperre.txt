@@ -1,0 +1,2 @@
+name = Randsperre fuer das Schiff
+spieler_rand = 1

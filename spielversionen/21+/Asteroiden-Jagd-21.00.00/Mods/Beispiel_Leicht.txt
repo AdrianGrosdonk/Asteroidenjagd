@@ -1,0 +1,4 @@
+name = Leichter Modus
+spieler_leben = 8
+asteroid_tempo = 70
+geld_prozent = 200

@@ -1,0 +1,20 @@
+MODS FUER ASTEROIDEN-JAGD
+Eine Mod ist eine .txt-Datei in diesem Ordner (Dateiname nicht mit _ beginnen).
+Jede Zeile: schluessel = wert   (# = Kommentar). Im Spiel: Hauptmenue -> Mods -> einschalten.
+Mehrere Mods gleichzeitig: bei gleichem Schluessel gewinnt die spaeter geladene Datei.
+
+name                 Anzeigename der Mod
+spieler_leben        1-10 (Standard 3)
+asteroid_tempo       20-400 Prozent
+geld_prozent         0-10000
+schaden_prozent      10-10000
+schusspause_prozent  5-500 (kleiner = schneller schiessen)
+boss_leben           100-1000000 (Standard 6000)
+extra_asteroiden     0-30 mehr pro Welle
+schub_prozent        20-400
+start_welle          1-100
+unverwundbar         0 oder 1
+powerup_prozent      0-5000
+farbe_rumpf, farbe_fluegel, farbe_schuss, farbe_asteroid   als R,G,B (0-255)
+
+Fuer neue Arten von Mods muss der Quelltext erweitert werden (Abschnitt MOD-SYSTEM).

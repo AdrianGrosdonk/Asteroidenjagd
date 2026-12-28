@@ -1,0 +1,5 @@
+name = Lava-Look
+farbe_rumpf = 255,170,60
+farbe_fluegel = 180,30,20
+farbe_schuss = 255,220,80
+farbe_asteroid = 190,80,50

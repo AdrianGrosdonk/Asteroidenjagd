@@ -1,0 +1,4 @@
+# Weisser Boss (naeheste Loesung zum weissen Quadrat)
+name = Weisser Boss
+farbe_boss = 255,255,255
+farbe_boss_dunkel = 225,225,225
